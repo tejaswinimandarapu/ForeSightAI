@@ -1,0 +1,13 @@
+timestamp,source_system,subsystem,metric,value,severity,message,failure_event_id
+2025-01-02T08:15:00Z,manufacturing,press_line,temperature_c,78.5,warning,"Thermal drift detected above baseline",INC-PL-332
+2025-01-02T08:20:00Z,manufacturing,press_line,temperature_c,82.1,critical,"Cooling lag persists >4 minutes",INC-PL-332
+2025-01-02T08:20:00Z,manufacturing,press_line,vibration_mm_s,12.4,warning,"Vibration exceeds SPC limit",INC-PL-332
+2025-01-02T08:25:00Z,manufacturing,cooling_loop,flow_rate_lpm,130,info,"Operator switched to backup chiller",
+2025-01-02T08:25:00Z,manufacturing,press_line,temperature_c,84.7,critical,"Predicted bearing seizure within 2h",INC-PL-332
+2025-01-02T08:27:00Z,manufacturing,press_line,error_rate_pct,4.8,warning,"Vision system rejects rising",INC-PL-332
+2025-01-02T08:30:00Z,manufacturing,cooling_loop,temperature_c,29.1,info,"Coolant returning to nominal range",
+2025-01-02T08:30:00Z,manufacturing,press_line,temperature_c,85.2,critical,"Auto-shutdown threshold within 0.3C",INC-PL-332
+2025-01-02T08:32:00Z,manufacturing,press_line,error_rate_pct,6.1,critical,"Quality rejects exceed SLA",INC-PL-332
+2025-01-02T08:35:00Z,manufacturing,press_line,power_draw_kw,410,warning,"Power draw spiking from friction load",INC-PL-332
+2025-01-02T08:38:00Z,manufacturing,press_line,temperature_c,86.4,critical,"Immediate manual intervention required",INC-PL-332
+

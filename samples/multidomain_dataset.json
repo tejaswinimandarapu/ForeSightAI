@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": "2025-02-03T11:00:00Z",
+    "source_system": "manufacturing",
+    "subsystem": "robot_arm",
+    "metric": "torque_nm",
+    "value": 420.5,
+    "severity": "warning",
+    "site_id": "plant-12",
+    "sensor_id": "arm-3",
+    "failure_event_id": "INC-ROB-118"
+  },
+  {
+    "timestamp": "2025-02-03T11:05:00Z",
+    "source_system": "manufacturing",
+    "subsystem": "robot_arm",
+    "metric": "temperature_c",
+    "value": 76.2,
+    "severity": "critical",
+    "site_id": "plant-12",
+    "sensor_id": "arm-3",
+    "failure_event_id": "INC-ROB-118"
+  },
+  {
+    "timestamp": "2025-02-03T11:08:00Z",
+    "source_system": "payments",
+    "subsystem": "fraud_scoring",
+    "metric": "model_latency_ms",
+    "value": 950,
+    "severity": "warning",
+    "region": "eu-west2",
+    "tags": ["highload", "card-present"]
+  },
+  {
+    "timestamp": "2025-02-03T11:09:30Z",
+    "source_system": "payments",
+    "subsystem": "fraud_scoring",
+    "metric": "error_rate_pct",
+    "value": 3.7,
+    "severity": "critical",
+    "failure_event_id": "INC-PAY-441",
+    "region": "eu-west2"
+  },
+  {
+    "timestamp": "2025-02-03T11:10:00Z",
+    "source_system": "saas",
+    "subsystem": "search_cluster",
+    "metric": "cpu_pct",
+    "value": 91.4,
+    "severity": "warning",
+    "site_id": "gcp-us-central",
+    "failure_event_id": null
+  },
+  {
+    "timestamp": "2025-02-03T11:11:00Z",
+    "source_system": "grid",
+    "subsystem": "substation_a",
+    "metric": "load_mw",
+    "value": 123.5,
+    "severity": "info",
+    "tags": ["midwest", "winter-peak"]
+  },
+  {
+    "timestamp": "2025-02-03T11:11:30Z",
+    "source_system": "grid",
+    "subsystem": "substation_a",
+    "metric": "breaker_state",
+    "value": 1,
+    "severity": "critical",
+    "message": "Breaker trip predicted",
+    "failure_event_id": "INC-GRD-029"
+  }
+]
+

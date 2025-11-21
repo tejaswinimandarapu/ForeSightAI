@@ -1,0 +1,8 @@
+[2025-01-14T19:05:12Z] WARNING gateway - spike detected path=/checkout latency_ms=820 errors=12 region=us-central1
+[2025-01-14T19:05:45Z] WARNING gateway - retry storm upstream=payments latency_ms=905 errors=18 region=us-central1
+[2025-01-14T19:06:10Z] CRITICAL gateway - saturation breach concurrent_sessions=5400 error_rate_pct=3.4 circuit_breaker=OPEN
+[2025-01-14T19:06:45Z] CRITICAL gateway - dependency timeout service=ledger timeout_ms=3000 retries=4
+[2025-01-14T19:07:15Z] WARNING gateway - cache miss surge cache_hit_pct=61 error_rate_pct=2.2
+[2025-01-14T19:07:55Z] CRITICAL gateway - failover failing status=degraded latency_ms=1100
+[2025-01-14T19:08:20Z] WARNING gateway - downstream jitter p95=780ms packet_loss_pct=1.2
+
